@@ -1,5 +1,4 @@
-from abc import ABC,abstractmethod
-class Emp(ABC):
+class Emp():
     def __init__(self,id,name,sal):
         self.id=id
         self.name=name
@@ -21,10 +20,11 @@ class Emp(ABC):
 
     def display(self):
         print(self.id,self.name,self.sal)
-    @abstractmethod
-    def calsal(self):
-        pass
 
+    def __str__(self):
+            return f'id={self.id} name={self.name} sal={self.sal}'
+        
+    
 class Hr(Emp):
     def __init__(self,id,name,sal,com):
         super().__init__(id,name,sal)
@@ -36,9 +36,7 @@ class Hr(Emp):
     def display(self):
         super().display()
         print(f"Commision:{self.com}")
-    def calsal(self):
-        print(f"Salary of HR:{self.com+self.sal}")
-
+    
 class Dev(Emp):
     def __init__(self,id,name,sal,bonus):
         super().__init__(id,name,sal)
@@ -50,12 +48,4 @@ class Dev(Emp):
     def display(self):
         super().display()
         print(f"Bonus:{self.bonus}")
-    def calsal(self):
-        print(f"Salary of HR:{self.sal+self.bonus}")
-
-e=Emp(1,"vaisha",30000)   
-d=Dev(2,"Ashwini",40000,1000)   
-h=Hr(5,"Sai",600000,2000) 
-e.calsal()
-d.calsal()
-h.calsal()
+    

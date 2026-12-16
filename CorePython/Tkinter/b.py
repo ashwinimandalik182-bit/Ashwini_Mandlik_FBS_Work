@@ -1,0 +1,16 @@
+import tkinter as t  
+root=t.Tk()
+root.title("Thise is my first GUI")
+root.geometry("800x400")
+e=t.Entry(root,bg="yellow")
+l=t.Label(root,text="Enter the name")
+e.grid(row=1,column=1)
+# e.pack()         
+def show():
+    data=e.get()
+    l.config(text="Your Name is"+data)
+    print(data)
+b=t.Button(root,text="Submit",command=show)
+# b.pack()
+b.grid(row=2,column=1)
+root.mainloop()
