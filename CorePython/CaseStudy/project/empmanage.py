@@ -3,15 +3,24 @@ from dev import Dev
 class EmpManage:
     empdetails={}
     def addEmp(self):
+
         emp=None
+
         eid=int(input("Enter Id of employee:"))
+
         if eid in EmpManage.empdetails:
+
             print("Employee id already exist..")
         else:
+
             name=input("Enter name of employee:")
+
             sal=float(input("Enter salary of employee:"))
+
             ch=int(input("1.For HR 2. For Dev:"))
+            
             if ch==1:
+
                 com=float(input("Enter Commission for HR:"))
                 emp=Hr(eid,name,sal,com)
             elif ch==2:
