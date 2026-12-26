@@ -3,4 +3,4 @@ l2=[]
 for i in l:
     if 2%i!=0:
         l2.append(i*i)
-print(l2)
+print("new list:",l2)
