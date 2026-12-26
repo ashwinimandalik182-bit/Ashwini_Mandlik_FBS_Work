@@ -18,3 +18,5 @@
 import sys
 li=[i for i in range(1,100000)]
 l2=(i for i in range(1,100000) )
+print(sys.getsizeof(li))
+print(sys.getsizeof(l2))
