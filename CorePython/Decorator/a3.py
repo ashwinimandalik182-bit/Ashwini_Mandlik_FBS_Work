@@ -3,5 +3,6 @@ def hi():
     print("I am from HI")
 def usit(a):
     #print(a)
+    print("I am from Us it")
     a()
 usit(hi)
