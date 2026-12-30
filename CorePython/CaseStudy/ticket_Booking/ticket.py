@@ -1,6 +1,4 @@
-
 from abc import ABC, abstractmethod
-
 class Ticket(ABC):
     def __init__(self,t_id,Cname,seat_no,seat_type,Date,time):
         self.t_id=t_id
@@ -8,12 +6,10 @@ class Ticket(ABC):
         self.seat_no=seat_no
         self.seat_type=seat_type
         self.Date=Date
-        self.time=time
-        
+        self.time=time   
     @abstractmethod
     def display(self):
         pass
-
     def gettId(self):
         return self.t_id
     def gettId(self,newTid):
@@ -38,6 +34,5 @@ class Ticket(ABC):
         return self.Date
     def setTime(self,newTime):
         self.Date=newTime
-
     def __str__(self):
         return f"Ticket ID:{self.t_id}\nCustomer Name:{self.Cname}\nSeat No:{self.seat_no}\nDate:{self.Date}\nTime:{self.time}"

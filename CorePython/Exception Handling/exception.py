@@ -3,7 +3,9 @@ n2=int(input("Enter the Number 2:"))
 try:
 
     print(n1//n2)
-except ZeroDivisionError as z:
+except ZeroDivisionError as z:# Specific Exception
     print("I am From Zero ",z)
-except Exception as e:
+except ValueError as v:
+    print("I am From Value ",v)
+except Exception as e:# Generalized Exception
     print(e)

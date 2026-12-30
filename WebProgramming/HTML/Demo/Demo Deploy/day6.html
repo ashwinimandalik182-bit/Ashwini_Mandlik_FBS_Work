@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia World</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #10101c;
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6c35c9, #25104d);
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #ddd;
+            font-size: 16px;
+        }
+
+        nav {
+            background: #191929;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #b58aff;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .section-title {
+            font-size: 25px;
+            margin-bottom: 20px;
+            border-left: 4px solid #9b59ff;
+            padding-left: 12px;
+        }
+
+        .media-card {
+            background: #1c1c30;
+            padding: 22px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #30304b;
+            transition: 0.3s;
+        }
+
+        .media-card:hover {
+            transform: translateY(-4px);
+            border-color: #9b59ff;
+        }
+
+        .media-card h3 {
+            margin-bottom: 15px;
+            color: #c5a4ff;
+        }
+
+        audio {
+            width: 100%;
+        }
+
+        video {
+            width: 100%;
+            max-height: 450px;
+            border-radius: 8px;
+            background: black;
+        }
+
+        iframe {
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #191929;
+            color: #aaa;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .container {
+                width: 94%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎬 Multimedia World</h1>
+        <p>Explore Music, Movies and Entertainment</p>
+    </header>
+
+    <nav>
+        <a href="#audio">Music</a>
+        <a href="#video">Movies</a>
+        <a href="#spotify">Spotify</a>
+        <a href="#youtube">YouTube</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Audio Section -->
+        <section id="audio">
+            <h2 class="section-title">🎵 Audio Player</h2>
+
+            <div class="media-card">
+                <h3>Listen to Music</h3>
+
+                <audio src="song.mp3"
+                       controls
+                       preload="metadata">
+                </audio>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section id="video">
+            <h2 class="section-title">🎥 Movie Trailer</h2>
+
+            <div class="media-card">
+                <h3>Spider-Man: Brand New Day</h3>
+
+                <video
+                    src="SPIDER-MAN_ BRAND NEW DAY – New Trailer (4K)_1080p.mp4"
+                    controls
+                    muted
+                    loop
+                    preload="metadata">
+                </video>
+            </div>
+        </section>
+
+        <!-- Spotify Section -->
+        <section id="spotify">
+            <h2 class="section-title">🎧 Spotify Music</h2>
+
+            <div class="media-card">
+                <h3>Listen on Spotify</h3>
+
+                <iframe
+                    src="https://open.spotify.com/embed/track/076cQxiYYSZmGYjtsyPKJk?utm_source=generator"
+                    height="352"
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- YouTube Section -->
+        <section id="youtube">
+            <h2 class="section-title">▶ YouTube Videos</h2>
+
+            <div class="media-card">
+                <h3>Watch on YouTube</h3>
+
+                <iframe
+                    src="https://www.youtube.com/embed/wY6UyatwVTA"
+                    title="YouTube video player"
+                    height="315"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Multimedia World | Created with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
