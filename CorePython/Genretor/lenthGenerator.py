@@ -1,8 +1,8 @@
 words = ["Python", "Java", "Programming", "SQL"]
-def lenGen():
+def lenGenr():
     for i in words:
         length=len(i)
-        yield length
-l=lenGen()
+        yield length  
+l=lenGenr()
 for num in l:
     print(num)
